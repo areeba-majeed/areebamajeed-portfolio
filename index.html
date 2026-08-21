@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Areeba Majeed | Frontend Developer</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="script.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Icons (Phosphor Icons for a clean, modern look) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body>
+    <!-- Global Particle Background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">&lt;Areeba/&gt;</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="ph ph-list"></i>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="resume.html" class="nav-link">Resume</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Theme">
+                    <span class="theme-toggle-slider">
+                        <i class="ph ph-moon theme-icon-dark"></i>
+                        <i class="ph ph-sun theme-icon-light"></i>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-orb orb-1"></div>
+            <div class="hero-orb orb-2"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-welcome">WELCOME TO MY PORTFOLIO</span>
+                <h1 class="hero-title reveal-name">Areeba Majeed</h1>
+                <div class="hero-typewriter">
+                    <span id="typewriter-text"></span><span class="cursor"></span>
+                </div>
+                <p class="hero-tagline">I specialize in <span>Full-Stack Web Development</span></p>
+
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="ph ph-briefcase"></i> View My Work
+                    </a>
+                    <a href="contact.html" class="btn btn-outline">
+                        <i class="ph ph-envelope-simple"></i> Get In Touch
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <i class="ph ph-arrow-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image fade-up">
+                    <div class="about-avatar">
+                        <img src="my-profile.png" alt="Areeba Majeed Profile Picture" class="profile-img">
+                    </div>
+                </div>
+                <div class="about-content fade-up" style="transition-delay: 0.2s">
+                    <div>
+                        <span class="section-subtitle">Get To Know Me</span>
+                        <h2 class="section-title">Who I Am</h2>
+                    </div>
+
+                    <p class="about-bio">
+                        I am a passionate frontend developer who turns ideas into pixel-perfect experiences. My focus
+                        lies in building scalable design systems, optimizing performance, and creating intuitive user
+                        interfaces that solve real problems.
+                    </p>
+
+                    <div class="about-badges">
+                        <div class="badge">
+                            <i class="ph ph-map-pin"></i> Pakistan - Open to Remote
+                        </div>
+                        <div class="badge">
+                            <div class="status-dot"></div> Available for Work
+                        </div>
+                    </div>
+                    <div style="margin-top: 10px;">
+                        <a href="Areeba_Majeed_Resume.pdf" target="_blank" class="btn btn-primary"><i class="ph ph-file-pdf"></i> Download Resume</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+        <div class="container">
+            <div class="section-header fade-up">
+                <span class="section-subtitle">What I build with</span>
+                <h2 class="section-title">Skills & Tech Stack</h2>
+            </div>
+
+            <div class="skills-grouped-container">
+                <!-- Group 1: Frontend Tech Stack -->
+                <div class="skill-group-block fade-up">
+                    <h3 class="skill-group-title"><i class="ph ph-layout"></i> Frontend Tech Stack</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <i class="ph ph-atom skill-icon"></i>
+                            <div class="skill-name">React.js</div>
+                            <div class="skill-level">Proficient</div>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-lightning skill-icon"></i>
+                            <div class="skill-name">Next.js</div>
+                            <div class="skill-level">Proficient</div>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-file-js skill-icon"></i>
+                            <div class="skill-name">JavaScript (ES6+)</div>
+                            <div class="skill-level">Proficient</div>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-wind skill-icon"></i>
+                            <div class="skill-name">Tailwind CSS</div>
+                            <div class="skill-level">Proficient</div>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-file-html skill-icon"></i>
+                            <div class="skill-name">HTML5</div>
+                            <div class="skill-level">Expert</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group 2: Backend & Database -->
+                <div class="skill-group-block fade-up" style="transition-delay: 0.15s">
+                    <h3 class="skill-group-title"><i class="ph ph-database"></i> Backend & Database</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <i class="ph ph-node-logo skill-icon"></i>
+                            <div class="skill-name">Node.js</div>
+                            <div class="skill-level">Proficient</div>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-cpu skill-icon"></i>
+                            <div class="skill-name">Express.js</div>
+                            <div class="skill-level">Proficient</div>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-database skill-icon"></i>
+                            <div class="skill-name">MongoDB & Mongoose</div>
+                            <div class="skill-level">Proficient</div>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-paper-plane-tilt skill-icon"></i>
+                            <div class="skill-name">REST APIs</div>
+                            <div class="skill-level">Proficient</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group 3: Tools, Utilities & Core Languages -->
+                <div class="skill-group-block fade-up" style="transition-delay: 0.3s">
+                    <h3 class="skill-group-title"><i class="ph ph-wrench"></i> Tools & Core Languages</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <i class="ph ph-git-branch skill-icon"></i>
+                            <div class="skill-name">Git & GitHub</div>
+                            <div class="skill-level">Proficient</div>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-figma-logo skill-icon"></i>
+                            <div class="skill-name">Figma</div>
+                            <div class="skill-level">Proficient</div>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-paper-plane-tilt skill-icon"></i>
+                            <div class="skill-name">Nodemailer / EmailJS</div>
+                            <div class="skill-level">Proficient</div>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-terminal-window skill-icon"></i>
+                            <div class="skill-name">C++</div>
+                            <div class="skill-level">Familiar</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deep Dive Soft Skills (Optional requested section) -->
+    <section class="section" style="background-color: var(--bg-surface-1);">
+        <div class="container">
+            <div class="section-header fade-up">
+                <span class="section-subtitle">Beyond The Code</span>
+                <h2 class="section-title">Core Strengths</h2>
+            </div>
+
+            <div class="deep-dive-grid">
+                <div class="deep-dive-card fade-up">
+                    <i class="ph ph-scales deep-dive-icon"></i>
+                    <h3 class="deep-dive-title">Decision Making</h3>
+                    <p class="deep-dive-desc">I evaluate tradeoffs quickly and ship with confidence, ensuring projects
+                        move forward without analysis paralysis.</p>
+                </div>
+                <div class="deep-dive-card fade-up" style="transition-delay: 0.2s">
+                    <i class="ph ph-lightbulb deep-dive-icon"></i>
+                    <h3 class="deep-dive-title">Problem Solving</h3>
+                    <p class="deep-dive-desc">I break down complex architectural challenges into manageable, logical
+                        components that are easy to maintain.</p>
+                </div>
+                <div class="deep-dive-card fade-up" style="transition-delay: 0.4s">
+                    <i class="ph ph-users-three deep-dive-icon"></i>
+                    <h3 class="deep-dive-title">Collaboration</h3>
+                    <p class="deep-dive-desc">I bridge the gap between design and engineering, communicating effectively
+                        to deliver a unified product vision.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div class="section-header fade-up">
+                <span class="section-subtitle">Projects</span>
+                <h2 class="section-title">Featured Works</h2>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: HrConnect -->
+                <div class="project-card fade-up">
+                    <div class="project-thumb"><i class="ph ph-users"></i></div>
+                    <div class="project-content">
+                        <h3 class="project-title">HrConnect - Job Portal</h3>
+                        <p class="project-desc">Developed a full-stack job portal connecting recruiters and job seekers. Features secure authentication, role-based access control, job management, and responsive candidate application workflows.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">MongoDB</span>
+                            <span class="project-tag">Express.js</span>
+                            <span class="project-tag">React.js</span>
+                            <span class="project-tag">Node.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/mirza1272/Multi-Branch-Recruitment-and-Applicant-Tracking-System.git" target="_blank" class="project-link"><i class="ph ph-github-logo"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Football Live Scoreboard -->
+                <div class="project-card fade-up" style="transition-delay: 0.1s">
+                    <div class="project-thumb"><i class="ph ph-soccer-ball"></i></div>
+                    <div class="project-content">
+                        <h3 class="project-title">Football Live Scoreboard</h3>
+                        <p class="project-desc">Built a real-time live scoreboard displaying match scores, fixtures, and competition details. Integrated third-party football APIs with backend caching and scheduled updates for optimized performance.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">React.js</span>
+                            <span class="project-tag">Express.js</span>
+                            <span class="project-tag">Node.js</span>
+                            <span class="project-tag">REST APIs</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/areeba-majeed/Football-Live-Scoreboard.git" target="_blank" class="project-link"><i class="ph ph-github-logo"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: FormFlow -->
+                <div class="project-card fade-up" style="transition-delay: 0.2s">
+                    <div class="project-thumb"><i class="ph ph-note-pencil"></i></div>
+                    <div class="project-content">
+                        <h3 class="project-title">FormFlow - AI Form Builder</h3>
+                        <p class="project-desc">Developed a dynamic form builder allowing users to create, publish, and manage customizable forms with multiple field types, public form sharing, response analytics dashboard, and Cloudinary file uploads.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Next.js</span>
+                            <span class="project-tag">TypeScript</span>
+                            <span class="project-tag">Node.js</span>
+                            <span class="project-tag">MongoDB</span>
+                            <span class="project-tag">Cloudinary</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/areeba-majeed/Form-Flow.git" target="_blank" class="project-link"><i class="ph ph-github-logo"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Ready to Collaborate Section (Replaces inline contact section on index.html) -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="collab-box fade-up">
+                <h2 class="collab-title">Ready to Collaborate?</h2>
+                <p class="collab-desc">
+                    I'm currently open to internships, freelance projects, and Full-time opportunities. Let's connect and build something extraordinary.
+                </p>
+                <div style="margin-top: 32px;">
+                    <a href="contact.html" class="btn btn-collab">
+                        START A CONVERSATION
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">&lt;Areeba/&gt;</div>
+                <div class="footer-nav">
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="resume.html">Resume</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/areeba-majeed" class="social-link" target="_blank"><i
+                            class="ph ph-github-logo"></i></a>
+                    <a href="https://www.linkedin.com/in/areeba-majeed-9283aa28a/" class="social-link"
+                        target="_blank"><i class="ph ph-linkedin-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Areeba Majeed. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
