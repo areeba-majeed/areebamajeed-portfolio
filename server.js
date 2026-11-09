@@ -14,10 +14,19 @@ const path = require('path');
 
 // Serve static assets from folders
 app.use(express.static(__dirname));
+app.use(express.static(path.join(__dirname, 'public')));
 app.use('/pages', express.static(path.join(__dirname, 'pages')));
 app.use('/css', express.static(path.join(__dirname, 'css')));
 app.use('/js', express.static(path.join(__dirname, 'js')));
 app.use('/assets', express.static(path.join(__dirname, 'assets')));
+
+// Direct route for Resume PDF with cache control
+app.get('/Areeba_Majeed_Resume.pdf', (req, res) => {
+    res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+    res.setHeader('Pragma', 'no-cache');
+    res.setHeader('Expires', '0');
+    res.sendFile(path.join(__dirname, 'public', 'Areeba_Majeed_Resume.pdf'));
+});
 
 // Production / Clean Route Aliases for Pages
 app.get('/contact', (req, res) => {
