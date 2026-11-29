@@ -56,6 +56,7 @@ Built with a fast, modern frontend stack powered by **Vite** and a **Node.js/Exp
 
 | Project | Stack | Repository |
 | :--- | :--- | :--- |
+| **Signal Reach** *(AI B2B Lead Generation)* | FastAPI, React, SQLAlchemy, Supabase, AI Agents, LLM APIs | [GitHub Repo](https://github.com/mirza1272/Signal-Reach) |
 | **HrConnect** *(Multi-Branch Recruitment & ATS)* | MongoDB, Express.js, React, Node.js | [GitHub Repo](https://github.com/mirza1272/Multi-Branch-Recruitment-and-Applicant-Tracking-System.git) |
 | **Football Live Scoreboard** | React.js, Express.js, Node.js, REST APIs | [GitHub Repo](https://github.com/areeba-majeed/Football-Live-Scoreboard.git) |
 | **FormFlow** *(AI Form Builder)* | Next.js, TypeScript, Node.js, MongoDB, Cloudinary | [GitHub Repo](https://github.com/areeba-majeed/Form-Flow.git) |

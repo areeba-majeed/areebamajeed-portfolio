@@ -297,6 +297,7 @@
   }
 
   [data-theme="dark"] .project-card,
+  [data-theme="dark"] .cert-card,
   [data-theme="dark"] .skill-card,
   [data-theme="dark"] .edu-card,
   [data-theme="dark"] .deep-dive-card,
@@ -467,6 +468,7 @@
   }
 
   [data-theme="dark"] .project-title,
+  [data-theme="dark"] .cert-title,
   [data-theme="dark"] .edu-title,
   [data-theme="dark"] .deep-dive-title,
   [data-theme="dark"] .resume-name,
@@ -480,6 +482,7 @@
   }
 
   [data-theme="dark"] .project-desc,
+  [data-theme="dark"] .cert-desc,
   [data-theme="dark"] .edu-inst,
   [data-theme="dark"] .deep-dive-desc,
   [data-theme="dark"] .resume-summary-text,
@@ -2006,4 +2009,130 @@
       .contact-form .form-row {
           grid-template-columns: 1fr !important;
       }
+  }
+
+  /* Certificates Grid & Cards */
+  .certificates-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+  }
+
+  @media (max-width: 768px) {
+      .certificates-grid {
+          grid-template-columns: 1fr;
+      }
+  }
+
+  .cert-card {
+      background-color: #ffffff;
+      border: 1px solid rgba(124, 58, 237, 0.15);
+      box-shadow: 0 10px 30px -10px rgba(99, 102, 241, 0.06);
+      border-radius: var(--border-radius-md);
+      padding: 26px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: var(--transition-smooth);
+  }
+
+  .cert-card:hover {
+      transform: translateY(-5px);
+      border-color: #a855f7;
+      box-shadow: 0 20px 40px -15px rgba(168, 85, 247, 0.25);
+  }
+
+  .cert-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 4px;
+  }
+
+  .cert-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(99, 102, 241, 0.12);
+      color: #4f46e5;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+  }
+
+  [data-theme="dark"] .cert-icon {
+      background: rgba(56, 189, 248, 0.12);
+      color: #38bdf8;
+  }
+
+  .cert-date {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #4f46e5;
+      background-color: #e0e7ff;
+      padding: 4px 12px;
+      border-radius: 100px;
+  }
+
+  [data-theme="dark"] .cert-date {
+      background: rgba(56, 189, 248, 0.12);
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.2);
+  }
+
+  .cert-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #1e1b4b;
+      line-height: 1.35;
+  }
+
+  .cert-issuer {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #7c3aed;
+  }
+
+  [data-theme="dark"] .cert-issuer {
+      color: #c084fc;
+  }
+
+  .cert-desc {
+      font-size: 0.9rem;
+      color: #475569;
+      line-height: 1.6;
+      flex-grow: 1;
+      margin-bottom: 6px;
+  }
+
+  .cert-link,
+  .resume-cert-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #4f46e5;
+      margin-top: 8px;
+      width: fit-content;
+  }
+
+  [data-theme="dark"] .cert-link,
+  [data-theme="dark"] .resume-cert-link,
+  [data-theme="dark"] .project-link {
+      color: #38bdf8;
+  }
+
+  .cert-link:hover,
+  .resume-cert-link:hover {
+      color: #7c3aed;
+      text-decoration: underline;
+  }
+
+  [data-theme="dark"] .cert-link:hover,
+  [data-theme="dark"] .resume-cert-link:hover,
+  [data-theme="dark"] .project-link:hover {
+      color: #c084fc;
   }

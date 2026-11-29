@@ -1,10 +1,10 @@
 
 // 1. Typewriter Effect
 const roles = [
-    "Full Stack Engineer",
-    "Software Developer",
-    "MERN Stack Enthusiast",
-    "Next.js Learner",
+    "Full Stack Developer",
+    "MERN Stack Developer",
+    "Next.js & FastAPI Builder",
+    "AI Agent Integrator",
     "UI/UX Minded Creator"
 ];
 let roleIndex = 0;
@@ -70,7 +70,7 @@ function initThemeToggle() {
 document.addEventListener("DOMContentLoaded", () => {
     initThemeToggle();
     if (typeElement) setTimeout(type, 1000);
-    generateGithubGraph();
+    if (typeof generateGithubGraph === 'function') generateGithubGraph();
 });
 
 // 2. Intersection Observer for Fade-Up Animations
